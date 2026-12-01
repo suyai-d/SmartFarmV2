@@ -30,8 +30,8 @@ EVALUATION_MAP = {
     "Granos": {
         "worksheet": "Granos",
         "items": [
-            ("Item 1: Organización y estandarización de lotes.", 5, "Campos con límites / Campos totales  **-> Consideraciones:** En el caso de organizaciones con menos del 80% fuera del estándar, la puntuación de este ítem se restablece a cero. Caso contrario se otorgará el puntaje proporcional correspondiente: 60 a 70 % 1 punto | 70 a 80 % 2 puntos | 80 a 90% 3 puntos | 90 a 95 % 4 puntos | más de 95 % 5 puntos."),
-            ("Item 2: Línea de guiado.", 5, "Campos con guiado / Campos totales **-> Consideraciones:** Será requisito que al menos 0% de los lotes cuenten con guiado | 40 a 60 % 1 punto | 60 a 70 % 2 puntos | 70 a 80 % 3 puntos | 80 a 90 % 4 puntos | más del 90 % 5 puntos."),
+            ("Item 1: Organización y estandarización de lotes.", 5, "Campos con límites / Campos totales  **-> Consideraciones:** En el caso de organizaciones con menos del 80% fuera del estándar, la puntuación de este ítem se restablece a cero."),
+            ("Item 2: Línea de guiado.", 5, "Campos con guiado / Campos totales **-> Consideraciones:** Será requisito que al menos 70% de los lotes cuenten con guiado, caso contrario la puntuación de reestablece a cero"),
             ("Item 3: Organización altamente conectada.", 5, "Al menos un campo con tres tipos de labores cargadas."),
             ("Item 4: Uso de prescripción en el planificador de trabajo.", 10,
              "Captura de pantalla del Planificador de Trabajo con al menos una prescripción Variable (Rx) y un mínimo del 70% de avance. Luego hacer clieck en este plan y evidenciar que está vinculado a un archivo Rx, demostrando que ambas evidencias corresponden al mismo lote y a la misma operación. Se consideran válidos planes de trabajo entre 1 de junio 2026 y 1 de junio 2027."),
@@ -44,48 +44,45 @@ EVALUATION_MAP = {
             ("Item 11: Uso de tecnologías integradas de cosecha.", 10, "PGSA, PSA, ATA, Combine Advisor, Active Yield. Analizador de máquina - filtro de fecha del 1 jun 2026 al 1 jun 2027. **-> Consideraciones:** Se solicitrá un uso superior a 65% en algún equipo para alguna de las funcionalidades mencionadas."),
             ("Item 12: Uso de tecnologías integradas de pulverización.", 10, "Captura de pantalla desde Operations Center en Analizador de máquina/Tecnología de pulverizador. **-> Consideraciones:** Se solicitará un uso superior a 65% en algún equipo para alguna de las tecnologías mencionadas."),
             ("Item 13: Señal de corrección StarFire.", 5, "Captura de pantalla desde el Op Center en Analizador de máquina con filtro de fecha 1 jun 2026 a 1 jun 2027 | 'Uso de Tecnología - Metricas de StarFire'. **->Consideraciones:** Se solicitará señal de corrección SF-RTK con uso superior al 80% en al menos un equipo."),
-            ("Item 14: El cliente tiene paquete CSC", 5, "Factura del paquete contratado"),
-            ("Item 15: Protocolo en Agronomy Analyzer", 15, "Captura de pantalla desde <Agronomy Analyzer> donde se evidencie el nombre de la organizacióon, el año y el estado."),
-            ("Item 16: Servicio de conectividad JDLink activado en al menos una máquina de otra marca/utilitarios", 15, "Captura de pantalla desde Configuración/Equipos en Operations Center (PLA no se considera otra marca)."),
+            ("Item 14: El cliente tiene paquete CSC.", 5, "Factura del paquete contratado"),
+            ("Item 15: Protocolo en Agronomy Analyzer.", 15, "Captura de pantalla desde <Agronomy Analyzer> donde se evidencie el nombre de la organizacióon, el año y el estado."),
+            ("Item 16: Servicio de conectividad JDLink activado en al menos una máquina de otra marca/utilitarios.", 15, "Captura de pantalla desde Configuración/Equipos en Operations Center (PLA no se considera otra marca)."),
         ]
     },
     "Ganadería": {
         "worksheet": "Ganadería",
         "items": [
-            ("Item 1: Organización y estandarización de lotes.", 10, "Captura de pantalla desde Operations Center: Configuración/ Campos / Campos / Vista tabla. Excel o PDF de vista anterior. **-> Consideraciones:** En el caso de organizaciones con menos del 60% fuera del estándar, la puntuación de este ítem se restablece a cero. Caso contrario se otorgará el puntaje proporcional correspondiente: 60 a 70 % 2 puntos | 70 a 80 % 4 puntos | 80 a 90% 6 puntos | 90 a 95 % 8 puntos | más de 95 % 10 puntos."),
-            ("Item 2: Labor Digitalizada", 10,"En al menos un lote tener digitalizada la capa de siembra y cosecha (mapa picado). **-> Consideraciones:** Sicuenta con las dos capas 5 puntos | adicional de 5 puntos si realizó alguna labor de manera variable (siembra / ferti)."),
-            ("Item 3: Uso de planificador de trabajo.", 15, "Video demostrativo: Planes de trabajo importados entre el 1 jun 2025 a 1 jun 2026. **-> Consideraciones:** el trabajo debe haber sido enviado y tener al menos un 20 % de avance. Cada etapa contabiliza 5 puntos (5 siembra, 5 cosecha, 5 aplicación)."),
-            ("Item 4: Equipo registrados en el Centro de Operaciones.", 5, "Video demostrativo de la organización donde se vea dos equipos y al menos un implemento asociado a la alimentación en cargador frontal."),
-            ("Item 5: Operadores registrados en el Centro de Operaciones.", 5,
-             "Captura de pantalla: Configuración -> Gestor de Equipo -> Pestaña Operadores con al menos un empleado añadido."),
-            ("Item 6: Productos registrados en el Centro de Operaciones.", 5, "Captura de pantalla: Configuración -> Productos e insumos -> al menos un producto químico o variedad registrada."),
-            ("Item 7: Uso de Operations Center Mobile.", 10, "Grabación de video que demuestre la navegación en la plataforma Móvil, capturando la pantalla inicial y demostrando información de al menos un equipo y un mapa agronómico de la pantalla 25/26 y la vista del planificador de trabajo. La ausencia de cualquiera de los ítems descritos anteriormente se considerará puntuación cero para este ítem."),
-            ("Item 8: JDLink activado en máquinas John Deere.", 10, "Maquinas con conectividad / Maquinas totales **-> Consideraciones:** En el caso de organizaciones con menos del 40% de máquinas con servicio de conectividad activado, la puntuación de este ítem se restablece a cero. Se otorgará el puntaje proporcional correspondiente: 40 a 50 % 2 punto | 50 a 60% 4 puntos | 60 a 70% 6 puntos | 70 a 80 % 8 puntos | más de 80% 10 puntos. Los dispositivos pendientes de transferencia y/o inactivos no se contarán."),
-            ("Item 9: Planes de mantenimiento en tractores.", 10, "¨Planes de Mantenimiento Personalizado para el 50 % de máquinas John Deere. **-> Consideraciones:** 50 a 60 % 2 puntos | 60 a 70 % 4 puntos | 70 a 80 % 6 puntos | 80 a 90 % 8 puntos | más del 90 % 10 puntos."),
-            ("Item 10: Mapeo de constituyentes.", 15, "Captura de pantallas desde el analizador de campos mostrando las capas de picado donde se evidencia el sensado de constituyentes en la temporada 2025/26. **-> Consideraciones:** si cuenta con el sensado de constituyentes equivale a 15 puntos, sino 0."),
-            ("Item 11: Mapeo de Corte o Henificación", 15,"Captura de pantalla desde el analizador de campos mostrando un mapa de corte o henificación registrado en la temporada 2025/26. **-> Consideraciones:** si cuenta con el mapa equivale a 15 puntos, sino 0."),
-            ("Item 12: Conectividad alimentación.", 20, "Al menos un tractor con conectividad visible en Operations Center. Evidencia captura de pantalla o video demostrando el recorrido en el patio de comida."),
-            ("Item 13: Alertas Personalizables", 15, "Captura de pantalla: Mapa -> Equipos donde muestra alguna alerta personalizable (ralenti, velocidad, nivel de cobustible). **-> Consideraciones:** la fecha de la alerta debe ser anterior o igual al 31/01/2026."),
-            ("Item 14: Paquete contratado con el concesionario (CSC).", 5, "Factura del paquete contratado."),
+            ("Item 1: Organización y estandarización de lotes.", 10, "Campos con límites / Campos totales  **-> Consideraciones:** En el caso de organizaciones con menos del 80% fuera del estándar, la puntuación de este ítem se restablece a cero."),
+            ("Item 2: Labor Digitalizada.", 15,"En al menos un lote tener digitalizada la capa de siembra y cosecha (mapa picado). **-> Consideraciones:** Sicuenta con las dos capas 15 puntos, sino el ítem se considera cero."),
+            ("Item 3: Manejo Variable.", 10, "Desde el analizador de trabajo captura de pantalla que evidencia Siembra o Fertilización variable durante la campaña 2026/2027 eh el lote presentado en el criterio anterior (Labor digitalizada)."),
+            ("Item 4: Uso del planificador de trabajo.", 20, "Captura de pantalla en la secció Planificador de Trabajo con al menos un trabajo entre el 1 jun de 2026 a 1 jun de 2027. **-> Consideraciones:** Se considera como plan válido aquellas operaciones asociadas a ganadería, evidenciándose con el tipo de cultivo que incluyan operador y producto asociado."),
+            ("Item 5: Equipos registrados en Operations Center.", 10,
+             "Captura de pantalla: Configuración -> Equipo -> Pestaña Apero con al menos un implemento asociado a ganadería, Ej: cargador frontal, segadora, etc."),
+            ("Item 6: Conectividad JDLink en tractores John Deere.", 10, "Captura de pantalla: Configuración -> Equipo: captura sin filtro doende se visualice el total de tractores."),
+            ("Item 7: Planes de mantenimiento en tractores.", 10, "Mantenimiento -> Mantenimiento -> Pestaña Todos los Equipos: exportar excel. El cálculo se realizará tomando las columnas "Estado de Plan de mantenimiento de fábrica" y "Estado de Plan de mantenimiento personalizado". **-> Consideraciones:** será requisito para obtener los 10 puntos, que el 30% o más de los tractores cuenten con planes de mantenimiento."),
+            ("Item 8: Mapeo de constituyentes.", 20, "Captura de pantalla desde el Analizador de campos, con las capas de un mapa de pocado donde se evidencia el sensado de constituyentes, en la temporada 2026 y/o 2027."),
+            ("Item 9: Mapeo de corte o henificación.", 20, "Captura de pantalla desde el Analizador de campos, con el mapa de corte o henificación registrados, en la temporada 2026 y/o 2027."),
+            ("Item 10: Alertas personalizables.", 15, "Captura de pantalla desde la vista Mapa -> Equipos, seleccionar un equipo que muestre alguna alerta personalizable (ralentí, velocidad, nivel de combustible. La fecha debe ser anterior o igual al 31/01/2027."),
+            ("Item 11: El cliente tiene paquete CSC.", 5,"Factura del paquete contratado."),
+            ("Item 12: Conectividad JDLink en rotoenfardadoras y megaenfardadores John Deere.", 5, "Captura de pantalla desde Configuración -> Equipos -> Aperos que demuestre el servicio de conectividad JDLinks en rotoenfardadoras y/o megaenfardadoras."),
         ]
     },
     "Cultivos de Alto Valor": {
         "worksheet": "Cultivos de Alto Valor",
         "items": [
-            ("Item 1: Organización y estandarización de lotes.", 15, "Campos con  límites / Campos totales **-> Consideraciones:** En el caso de organizaciones con menos del 60% fuera del estándar, la puntuación de este ítem se restablece a cero. Caso contrario se otorgará el puntaje proporcional correspondiente: 60 a 70 % 3 punto | 70 a 80 % 6 puntos | 80 a 90% 9 puntos | 90 a 95 % 12 puntos | más de 95 % 15 puntos."),
-            ("Item 2: Labor Digitalizada.", 10, "Tener una operación digitalizada. Presentar el pdf del informe del Analizador de Trabajo de cualquier operación, ya sea preparación de suelo, siembra, pulverización o cosecha que se haya realizado."),
-            ("Item 3: Uso del Operations Center Mobile.", 10, "Grabación de video que demuestre la navegación en la plataforma móvil, capturando la pantalla inicial y demostrando información de al menos un equipo y un mapa agronómico de la campaña 25/26 y la vista de planificador de trabajo. **-> Consideraciones:** La ausencia de cualquiera de los ítems descritos se considerará puntuación 0."),
-            ("Item 4: JDLink activado en máquinas John Deere.", 10, "Equipos con conectividad / Total equipos. **-> Consideraciones:** En caso de organizaciones con menos del 40 % de máquinas con servicio de conectividad, la puntuación se restablece a cero. Del 40 a 50 % 2 puntos | 50 a 60 % 4 puntos | 60 a 70 % 6 puntos | 70 a 80 % 8 puntos | más del 80 % 10 puntos. Los dispositivos pendientes de transferencia y/o inactivos, no se considerarán."),
-            ("Item 5: Lineas de guiado", 5, "Campos con guiado / Campos totales. **-> Consideraciones:** Será requisito que al menos el 20 % de los campos cuenten con guiado. De 20 a 40 % 1 punto | 40 a 50 % 2 puntos | 50 a 60 % 3 puntos | 60 a 80 % 4 puntos | más de 80 % 5 puntos."),
-            ("Item 6: % uso de Autotrac en Tractor", 20, "Analizador de máquina - Guiado donde se muestren todos los equipos. Filtro de fechas entre el 1 jun 2025 a 1 jun 2026. **-> Consideraciones:** se solicitará un promedio de 30% de uso de Autotrac en tractores de menos de 140 hp"),
-            ("Item 7: Uso de funcionalidades avanzadas: Guiado Pasivo de Implemento", 20, "Analizador de máquina - vista guiado. **-> Consideraciones:** al menos un equipo con la utilización de Guiado Pasivo del Implemento."),
-            ("Item 8: Señal de corrección StarFire.", 10, "Analizador de máquina - métricas StarFire. Filtro de fechas entre el 1 jun 2025 a 1 jun 2026 **-> Consideraciones:** señal de corrección StarFire y/o RTK (SF2, SF3, SF-RTK, RTK) en al menos una etapa del ciclo productivo. Se obtendrán 5 puntos extra si se utiliza señal SF-RTK."),
-            ("Item 9: Paquete contratado con el concesionario (CSC).", 5, "Factura del paquete contratado."),
-            ("Item 10: Equipos Registrados en Operations Center.", 5, "Video demostrativo: Configuración -> Equipo -> pestaña Máquina y pestaña Apero donde debe verse 2 equipos y al menos 1 implemento."),
-            ("Item 11: Operadores registrados en Operations Center.", 5, "Captura de pantalla: Configuración -> Gestor de Equipo -> Pestaña Operadores donde debe verse al menos un empleado añadido."),
-            ("Item 12: Productos registrados en el Operations Center.", 5, "Captura de pantalla: Configuración -> Productos e insumos -> al menos un producto químico o variedad registrada."),
-            ("Item 13: Alertas Personalizables.", 15, "Captura de pantalla: Mapa -> Equipos -> pestaña Avisos, debe mostrarse al menos alguna alerta personalizable (ralenti, velocidad, nivel de combustible). La fecha de la alerta debe ser anterior o igual al 31/01/2026."),
-            ("Item 14: Uso del planificador de trabajo para alguna operacion.", 15, "Captura de pantalla: Planificador de trabajo con al menos un trabajo en estado importado, entre el 1 junio 2025 y 1 junio 2026."),
+            ("Item 1: Organización y estandarización de lotes.", 5, "Campos con  límites / Campos totales **-> Consideraciones:** En el caso de organizaciones con menos del 60% fuera del estándar, la puntuación de este ítem se restablece a cero."),
+            ("Item 2: Labor Digitalizada.", 20, "Tener una operación digitalizada. Presentar el pdf del informe del Analizador de Trabajo de cualquier operación, ya sea preparación de suelo, siembra, pulverización o cosecha que se haya realizado. El equipo que haya realizado la labor tiene que ser una tractor de menos de 100 hp."),
+            ("Item 3: Servicio de conectividad JDLink activado en tractores John Deere.", 10, "Captura de pantalla Configuración -> Equipo, que demuestre la conectividad JDLink en tractores de menos de 100 hp. **-> Consideraciones:** Si la organización posee menos del 50% de máquinas con servicio de conectividad activado, la puntuación se reestablece a cero."),
+            ("Item 4: Lineas de Guiado.", 5, "Campos sin guiado / Campos totales. Para obtener los 5 puntos, el 20% o más de los lotes deben contar con guiado."),
+            ("Item 5: % Uso Autotrac Tractor.", 20, "Captura de pantalla desde Analizador de máquina -> Utilización de tecnología -> Guiado donde se muestren todos los equipos de la organización. Filtro del 1 jun 26 al 1 jun 27. Se colicitará en promedio un 30% de uso de Autotrac en tractores de menos de 100 hp."),
+            ("Item 6: Uso de funcionalidades avanzadas.", 20, "Exportar PDF desde el analizador de máquina, vista guiado, con filtro desde el 1 jun 26 al 1 jun 27. Debe mostrar uso en tractores de menos de 100 hp."),
+            ("Item 7: Señal de corrección StarFire.", 10, "Captura de pantalla desde Analizador de máquina -> Métricas de StarFire, filtro de fecha desde 1 jun 26 a 1 jun 27. **-> Consideraciones:** SF2/SF3/SF-RTK/RTK en al menos una etapa del ciclo productivo."),
+            ("Item 8: Paquete contratado con el concesionario (CSC).", 5, "Factura del paquete contratado."),
+            ("Item 9: Servicio de conectividad JDLink en al menos una máquina de otra marca/utilitario.", 15, "Captura desde Configurción -> Equipo, demostrando al menos un equipo no JD con conectividad."),
+            ("Item 10: Operadores Registrados en Operations Center.", 5, "Captura de pantalla desde Configuración -> Gestor de equipo -> operadores, debe verse al menos un empleado añadido."),
+            ("Item 11: Planes de mantenimiento en tractores.", 5, "Mantenimiento -> Mantenimiento -> Pestaña Todos los Equipos: exportar excel. El cálculo se realizará tomando las columnas "Estado de Plan de mantenimiento de fábrica" y "Estado de Plan de mantenimiento personalizado". **-> Consideraciones:** será requisito para obtener los 10 puntos, que el 30% o más de los tractores cuenten con planes de mantenimiento."),
+            ("Item 12: Alertas personalizables.", 15, "Captura de pantalla desde la vista Mapa -> Equipos, seleccionar un equipo que muestre alguna alerta personalizable (ralentí, velocidad, nivel de combustible. La fecha debe ser anterior o igual al 31/01/2027."),
+            ("Item 13: Uso del planificador de trabajo para alguna operación.", 15, "Captura de pantalla: Planificador de Trabajo con al menos un trabajo entre el 1 jun 26 y 1 jun 27. Se considera plan de trabajo válido aquillas operaciones asociadas a HVC, evidenciandose con el tipo de cultivo o realización con tractor de baja potencia."),
         ]
     }
 }
@@ -235,8 +232,8 @@ with t2:
                         except Exception as e:
                             st.error(f"Error: {e}")
 
-    st.link_button("📂 Acceder a Carpeta de Evidencias (Drive)",
-                   "https://drive.google.com/drive/folders/1ojOeFXuiPof9R0qTL9BPeipig9pwOdzW?usp=sharing")
+    st.link_button("📂 Acceder a los criterios de las evidencias",
+                   "https://grupoconci-my.sharepoint.com/:b:/g/personal/sdagatti_conci_com_ar/IQB5BY2HD4prT4V8NbjZMc6GAbizqrM1VffpTaUpKicFAVg?e=XOBqJc")
 
 # --- TAB 3: ANÁLISIS GENERAL (CON MÉTRICAS GLOBALES) ---
 with t3:
