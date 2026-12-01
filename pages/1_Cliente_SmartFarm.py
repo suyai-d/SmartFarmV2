@@ -45,7 +45,7 @@ EVALUATION_MAP = {
             ("Item 12: Uso de tecnologías integradas de pulverización.", 10, "Captura de pantalla desde Operations Center en Analizador de máquina/Tecnología de pulverizador. **-> Consideraciones:** Se solicitará un uso superior a 65% en algún equipo para alguna de las tecnologías mencionadas."),
             ("Item 13: Señal de corrección StarFire.", 5, "Captura de pantalla desde el Op Center en Analizador de máquina con filtro de fecha 1 jun 2026 a 1 jun 2027 | 'Uso de Tecnología - Metricas de StarFire'. **->Consideraciones:** Se solicitará señal de corrección SF-RTK con uso superior al 80% en al menos un equipo."),
             ("Item 14: El cliente tiene paquete CSC.", 5, "Factura del paquete contratado"),
-            ("Item 15: Protocolo en Agronomy Analyzer.", 15, "Captura de pantalla desde <Agronomy Analyzer> donde se evidencie el nombre de la organizacióon, el año y el estado."),
+            ("Item 15: Protocolo en Agronomy Analyzer.", 15, "Captura de pantalla desde <Agronomy Analyzer> donde se evidencie el nombre de la organización, el año y el estado."),
             ("Item 16: Servicio de conectividad JDLink activado en al menos una máquina de otra marca/utilitarios.", 15, "Captura de pantalla desde Configuración/Equipos en Operations Center (PLA no se considera otra marca)."),
         ]
     },
