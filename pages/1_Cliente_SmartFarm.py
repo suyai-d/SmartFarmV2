@@ -53,7 +53,7 @@ EVALUATION_MAP = {
         "worksheet": "Ganadería",
         "items": [
             ("Item 1: Organización y estandarización de lotes.", 10, "Campos con límites / Campos totales  **-> Consideraciones:** En el caso de organizaciones con menos del 80% fuera del estándar, la puntuación de este ítem se restablece a cero."),
-            ("Item 2: Labor Digitalizada.", 15,"En al menos un lote tener digitalizada la capa de siembra y cosecha (mapa picado). **-> Consideraciones:** Sicuenta con las dos capas 15 puntos, sino el ítem se considera cero."),
+            ("Item 2: Labor Digitalizada.", 15,"En al menos un lote tener digitalizada la capa de siembra y cosecha (mapa picado). **-> Consideraciones:** Si cuenta con las dos capas 15 puntos, sino el ítem se considera cero."),
             ("Item 3: Manejo Variable.", 10, "Desde el analizador de trabajo captura de pantalla que evidencia Siembra o Fertilización variable durante la campaña 2026/2027 eh el lote presentado en el criterio anterior (Labor digitalizada)."),
             ("Item 4: Uso del planificador de trabajo.", 20, "Captura de pantalla en la secció Planificador de Trabajo con al menos un trabajo entre el 1 jun de 2026 a 1 jun de 2027. **-> Consideraciones:** Se considera como plan válido aquellas operaciones asociadas a ganadería, evidenciándose con el tipo de cultivo que incluyan operador y producto asociado."),
             ("Item 5: Equipos registrados en Operations Center.", 10,
