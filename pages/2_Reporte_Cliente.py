@@ -54,7 +54,7 @@ EVALUATION_MAP = {
     "Ganadería": {
         "worksheet": "Ganadería",
         "items": [
-            ("tem 1: Organización y estandarización de lotes.", 10,
+            ("Item 1: Organización y estandarización de lotes.", 10,
              "80% de campos bien nombrados y con límites."),
             ("Item 2: Labor Digitalizada.", 15, "Capa de siembra y cosecha (mapa de picado)."),
             ("Item 3: Manejo Variable.", 10,
